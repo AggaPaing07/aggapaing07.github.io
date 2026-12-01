@@ -1,56 +1,67 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "About me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
+I'm a **Robotics and Artificial Intelligence** undergraduate at [King Mongkut's Institute of Technology Ladkrabang (KMITL)](https://www.kmitl.ac.th/), Thailand, studying on a 75% merit-based tuition fee scholarship. My research focuses on **vision-language models (VLMs)** and how well they perceive the physical world. I'm currently building a benchmark that tests VLMs on counting, ordering and localizing electronic components.
 
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+I also like getting my hands on real hardware: programming ABB industrial robot arms, wiring relay safety circuits and control panels, and building drone systems. Alongside my studies I work as a part-time teaching assistant for General Physics Laboratory and Engineering Drawing at KMITL.
 
-A data-driven personal website
+**Interests:** computer vision · vision-language models · robot perception · ABB robot arms · indoor localization
+
+<a href="/files/Agga_Paing_CV.pdf" class="btn btn--primary">Download CV (PDF)</a>
+
+Research
 ======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your Markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the Markdown files! You can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+**ElectroSight: Benchmarking Visual Perception of Electronic Components in Vision-Language Models**<br>
+**Agga Paing**, Aye Pyae Pyae Khin, Thura Aung · *In progress (since 11/2026)*
 
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
+A benchmark for evaluating how well vision-language models perceive electronic components: **counting** them, **ordering** them, and **localizing** them in images.
 
-Getting started
+Projects
 ======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](https://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+**Safe Mini UPS** · *11/2026 · team of 4*<br>
+Analog 5 V USB backup supply that switches from a 12 V main source to a 7 V Li-ion pack with no output gap. A comparator-driven MOSFET "ideal diode" cut battery-path loss about 60× compared with a standard diode (0.012 V vs 0.74 V drop).<br>
+*Contribution:* circuit wiring, concept design and technical documentation.
 
-Create content & metadata
-------
-For site content, there is one Markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a Markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each Markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
+**Lost and Found Tracker** · *11/2026 · team of 4*<br>
+Campus lost-item matching system in Python built on hand-written data structures and algorithms.<br>
+*Contribution:* grouping and sorting algorithms (hash table, insertion and merge sort) and the Business Intelligence & Admin Analytics backend.
 
-**Markdown generator**
+**Tello Follow-Me Drone** · *09/2026 · team of 5*<br>
+Python program (OpenCV, MediaPipe, djitellopy) that makes a DJI Tello follow a person, climb when it sees red, obey hand-sign commands (rotate, flip, land), recover after flips, and record every flight.<br>
+*Contribution:* control software development and system concept design.
 
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
+**Industrial Control Panel & Relay Safety Circuit** · *08/2026 · team of 4*<br>
+24 V DC control panel with a fail-safe relay safety chain (Emergency Stop, light curtain, seal-in start, status lamps) and an interlocked relay H-bridge for DC motor direction, integrated with a cobot's Safe Stop inputs and a conveyor for a pick-and-place task.<br>
+*Contribution:* panel and safety-circuit wiring.
 
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and Markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
+**Indoor Drone Positioning System** · *03/2026 · team of 4*<br>
+UWB real-time locating system (DWM1001, ESP32, ROS 2) that tracks a drone indoors without GPS. Kalman filtering reduced the X-axis position error to 0.14 m.<br>
+*Contribution:* ROS 2/RViz2 visualization and distance/position estimation simulation.
 
-Example: editing a Markdown file for a talk
-![Editing a Markdown file for a talk](/images/editing-talk.png)
+**Pneumatic Systems Lab** · *03/2026*<br>
+Built pneumatic circuits from schematics (cylinders, valves, sensors) and programmed PLC ladder logic to automate sequenced actuator operations.
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+**ABB Robotic Arm Precision Control** · *02/2026*<br>
+Programmed an ABB industrial robot in RAPID (FlexPendant) for suction-cup pick-and-place and stacking, and for drawing precise paths with a custom 3D-printed pencil end effector.
+
+Experience
+======
+
+* **Teaching Assistant** (Part-time), General Physics Lab 2, KMITL · *12/2026 – present*
+* **Teaching Assistant** (Part-time), Engineering Drawing Course, KMITL · *07/2026 – present*
+* **Mobile Robot Workshop Head** (Seasonal), Robotics and AI Camp, KMITL · *12/2025 – 01/2026*
+* **Inventory Maintenance** (Volunteer), Robotics and AI, KMITL · *06/2025 – present*
+
+Skills
+======
+
+* **Software:** Python, OpenCV, MediaPipe, ROS 2/RViz2, ABB RAPID, PLC ladder logic
+* **Hardware:** analog and relay safety circuits, pneumatics, ESP32, CAD, 3D printing
